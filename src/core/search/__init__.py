@@ -1,0 +1,1 @@
+from .send_query_digikala import SendQueryDigikala
